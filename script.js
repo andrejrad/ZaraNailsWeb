@@ -100,7 +100,9 @@ const translations = {
             benefit5: "Relaxing Atmosphere"
         },
         footer: {
-            copyright: "© 2026 Zara Nails. All rights reserved. | Luxury Nail Care"
+            copyright: "© 2026 Zara Nails. All rights reserved. | Luxury Nail Care",
+            downloadOn: "Download on the",
+            getItOn: "Get it on"
         },
         fab: {
             title: "Book Now"
@@ -211,7 +213,9 @@ const translations = {
             benefit5: "Opuštajuća Atmosfera"
         },
         footer: {
-            copyright: "© 2026 Zara Nails. Sva prava pridržana. | Luksuzna Njega Noktiju"
+            copyright: "© 2026 Zara Nails. Sva prava pridržana. | Luksuzna Njega Noktiju",
+            downloadOn: "Preuzmi na",
+            getItOn: "Dostupno na"
         },
         fab: {
             title: "Rezerviraj"
