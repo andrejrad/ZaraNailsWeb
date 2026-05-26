@@ -104,6 +104,11 @@ const translations = {
         },
         fab: {
             title: "Book Now"
+        },
+        consent: {
+            message: "We use cookies and tracking technologies to personalise ads and analyse traffic. Accepting helps us improve your experience and show you relevant ads.",
+            acceptAll: "Accept All",
+            decline: "Decline"
         }
     },
     hr: {
@@ -210,6 +215,11 @@ const translations = {
         },
         fab: {
             title: "Rezerviraj"
+        },
+        consent: {
+            message: "Koristimo kolačiće i tehnologije praćenja za personalizaciju oglasa i analizu prometa. Prihvaćanjem nam pomažete poboljšati vaše iskustvo i prikazati relevantne oglase.",
+            acceptAll: "Prihvati sve",
+            decline: "Odbij"
         }
     }
 };
@@ -596,3 +606,102 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 console.log('✨ Zara Nails Website Loaded Successfully! ✨');
+
+// ===== GOOGLE CONSENT MODE v2 MANAGER =====
+(function () {
+    var CONSENT_KEY = 'zaranails-consent';
+    var banner = document.getElementById('cookie-consent-banner');
+    var acceptBtn = document.getElementById('cookie-accept-all');
+    var declineBtn = document.getElementById('cookie-decline');
+
+    function updateConsent(granted) {
+        var state = granted ? 'granted' : 'denied';
+        if (typeof gtag === 'function') {
+            gtag('consent', 'update', {
+                'ad_storage': state,
+                'analytics_storage': state,
+                'ad_user_data': state,
+                'ad_personalization': state
+            });
+        }
+    }
+
+    function hideBanner() {
+        if (banner) banner.classList.remove('visible');
+    }
+
+    function showBanner() {
+        if (banner) banner.classList.add('visible');
+    }
+
+    var storedConsent = localStorage.getItem(CONSENT_KEY);
+    if (storedConsent === 'granted') {
+        updateConsent(true);
+    } else if (storedConsent !== 'denied') {
+        showBanner();
+    }
+
+    if (acceptBtn) {
+        acceptBtn.addEventListener('click', function () {
+            localStorage.setItem(CONSENT_KEY, 'granted');
+            updateConsent(true);
+            hideBanner();
+        });
+    }
+
+    if (declineBtn) {
+        declineBtn.addEventListener('click', function () {
+            localStorage.setItem(CONSENT_KEY, 'denied');
+            hideBanner();
+        });
+    }
+})();
+// ===== GOOGLE CONSENT MODE v2 MANAGER =====
+(function () {
+    var CONSENT_KEY = 'zaranails-consent';
+    var banner = document.getElementById('cookie-consent-banner');
+    var acceptBtn = document.getElementById('cookie-accept-all');
+    var declineBtn = document.getElementById('cookie-decline');
+
+    function updateConsent(granted) {
+        var state = granted ? 'granted' : 'denied';
+        if (typeof gtag === 'function') {
+            gtag('consent', 'update', {
+                'ad_storage': state,
+                'analytics_storage': state,
+                'ad_user_data': state,
+                'ad_personalization': state
+            });
+        }
+    }
+
+    function hideBanner() {
+        if (banner) banner.classList.remove('visible');
+    }
+
+    function showBanner() {
+        if (banner) banner.classList.add('visible');
+    }
+
+    var storedConsent = localStorage.getItem(CONSENT_KEY);
+    if (storedConsent === 'granted') {
+        updateConsent(true);
+    } else if (storedConsent !== 'denied') {
+        showBanner();
+    }
+
+    if (acceptBtn) {
+        acceptBtn.addEventListener('click', function () {
+            localStorage.setItem(CONSENT_KEY, 'granted');
+            updateConsent(true);
+            hideBanner();
+        });
+    }
+
+    if (declineBtn) {
+        declineBtn.addEventListener('click', function () {
+            localStorage.setItem(CONSENT_KEY, 'denied');
+            hideBanner();
+        });
+    }
+})();

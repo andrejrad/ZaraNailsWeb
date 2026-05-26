@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google Consent Mode v2 - Default denied for EEA compliance -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'analytics_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18177106238"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-18177106238');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="categoryPages.glitterMagic.title">Glitter Magic - Zara Nails Gallery</title>
@@ -161,6 +182,17 @@
     <a href="https://zara-nails-salon.web.app" class="fab-button" target="_blank" data-i18n-title="fab.title" title="Book Now">
         <i class="fas fa-calendar-plus"></i>
     </a>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent-banner" class="cookie-consent-banner" role="dialog" aria-label="Cookie consent">
+        <div class="cookie-consent-content">
+            <p class="cookie-consent-text" data-i18n="consent.message">We use cookies and tracking technologies to personalise ads and analyse traffic. Accepting helps us improve your experience and show you relevant ads.</p>
+            <div class="cookie-consent-buttons">
+                <button id="cookie-accept-all" class="cookie-btn cookie-btn-accept" data-i18n="consent.acceptAll">Accept All</button>
+                <button id="cookie-decline" class="cookie-btn cookie-btn-decline" data-i18n="consent.decline">Decline</button>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
